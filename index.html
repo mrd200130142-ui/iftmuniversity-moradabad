@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IFTM University, Moradabad | Official Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="top-bar no-print">
+    <span>&#9742; +91-9639004077 &nbsp;|&nbsp; &#9993; info@iftmuniversity.ac.in</span>
+    <a onclick="openSearch()">EXAMINATION RESULT &amp; DEGREE VERIFICATION &rarr;</a>
+  </div>
+
+  <header class="navbar no-print">
+    <img src="logo.png" alt="IFTM University Moradabad" class="nav-logo" onclick="showView('homeView')" />
+    <div class="nav-actions">
+      <button class="nav-res-btn" onclick="openSearch()">RESULT</button>
+      <button class="burger-btn" onclick="toggleMenu(true)" aria-label="Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- Sidebar Menu -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden no-print" onclick="toggleMenu(false)"></div>
+  <aside id="sideDrawer" class="side-drawer hidden no-print">
+    <div class="drawer-close">
+      <span>IFTM UNIVERSITY MENU</span>
+      <button onclick="toggleMenu(false)">&times;</button>
+    </div>
+    <ul class="drawer-list">
+      <li onclick="navTo('homeView')">ABOUT US</li>
+      <li onclick="navTo('homeView')">ACADEMICS</li>
+      <li onclick="navTo('homeView')">ADMISSIONS</li>
+      <li class="hl" onclick="openSearch()">EXAMINATION / RESULT</li>
+      <li onclick="navTo('homeView')">CAMPUS LIFE</li>
+      <li onclick="navTo('homeView')">RESEARCH</li>
+      <li onclick="navTo('homeView')">TRAINING &amp; PLACEMENTS</li>
+      <li onclick="navTo('homeView')">GALLERY</li>
+      <li onclick="navTo('homeView')">ONLINE FEE</li>
+      <li onclick="openSearch()">ERP LOGIN</li>
+      <li onclick="navTo('homeView')">LIBRARY</li>
+      <li onclick="navTo('homeView')">CAREER</li>
+      <li onclick="navTo('homeView')">ENQUIRE</li>
+      <li onclick="navTo('homeView')">IQAC</li>
+      <li onclick="navTo('homeView')">GRIEVANCE</li>
+      <li onclick="navTo('homeView')">FEEDBACK</li>
+      <li onclick="navTo('homeView')">PROFILE</li>
+      <li class="hl" onclick="openSearch()">PH.D. / B.TECH RESULT 2026-27</li>
+    </ul>
+  </aside>
+
+  <!-- 1. HOME VIEW -->
+  <main id="homeView" class="no-print">
+    <section class="hero">
+      <div class="hero-tag">ESTABLISHED BY UP GOVT. ACT NO. 24 OF 2010 &middot; NAAC 'A' GRADE</div>
+      <h1>IFTM University, Moradabad</h1>
+      <p>Lodhipur Rajput, Delhi Road (NH-24), Moradabad, Uttar Pradesh — A premier multidisciplinary university committed to academic excellence, innovation &amp; global careers.</p>
+      <div class="hero-btns">
+        <button class="btn-gold" onclick="openSearch()">Check Result / Degree Verification</button>
+        <button class="btn-outline" onclick="toggleMenu(true)">Explore Menu</button>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="feature-grid">
+        <div class="feat-card feat-act">
+          <span class="feat-badge">SPORTS &amp; CULTURE</span>
+          <h3>Co-Curricular Activities</h3>
+        </div>
+        <div class="feat-card feat-ncc">
+          <span class="feat-badge">NCC UNIT</span>
+          <h3>National Cadet Corps</h3>
+        </div>
+      </div>
+
+      <div class="news-box">
+        <div class="news-top">
+          <h3>Updates &amp; News</h3>
+          <button class="btn-gold" style="padding:6px 12px;font-size:11px" onclick="openSearch()">VIEW ALL</button>
+        </div>
+        <ul class="news-list">
+          <li onclick="openSearch()"><span class="news-date">2026-11-14</span> B.Tech (All Branches) Final Degree &amp; Consolidated Certificate Portal Active — Verify via Roll Number</li>
+          <li onclick="openSearch()"><span class="news-date">2026-10-01</span> Even Semester Examination Results 2025-26 Declared — Click here to check</li>
+          <li><span class="news-date">2026-08-20</span> Admissions Open for Academic Session 2026-27 across Engineering, Pharmacy &amp; Management</li>
+        </ul>
+      </div>
+
+      <h2 class="sec-h">Programs In University</h2>
+      <div class="prog-grid">
+        <div class="prog-card">
+          <div class="prog-head">Diploma Programmes</div>
+          <ul class="prog-ul">
+            <li>Diploma (Computer Science)</li><li>Diploma (Electronics &amp; Communication)</li>
+            <li>Diploma (Electrical Engineering)</li><li>Diploma (Mechanical Engineering)</li>
+            <li>Diploma (Civil Engineering)</li><li>Diploma in Pharmacy (D.Pharm)</li>
+          </ul>
+        </div>
+        <div class="prog-card">
+          <div class="prog-head">Under-Graduate Programmes</div>
+          <ul class="prog-ul">
+            <li>B.Tech. (Mechanical Engineering)</li><li>B.Tech. (Computer Science &amp; Engg.)</li>
+            <li>B.Tech. (Civil &amp; Electrical Engg.)</li><li>B.Pharm / B.Lib. &amp; Information Science</li>
+            <li>BA (Hons. with Research) English / Hindi / Economics</li><li>BBA / BCA / B.Sc. / B.Com.</li>
+          </ul>
+        </div>
+        <div class="prog-card">
+          <div class="prog-head">Post-Graduate Programmes</div>
+          <ul class="prog-ul">
+            <li>M.Tech. (Mechanical / CSE)</li><li>MBA / MCA / M.Pharm</li>
+            <li>M.Ed. / MA (Education)</li><li>M.Sc. (Physics / Chemistry / Biotech)</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="sec-h">Our Top Recruiters</h2>
+      <div class="rec-grid">
+        <div class="rec-item" style="color:#c2410c">SUN PHARMA</div>
+        <div class="rec-item" style="color:#1e293b">Radico</div>
+        <div class="rec-item" style="color:#b91c1c">MG MOTOR</div>
+        <div class="rec-item" style="color:#9d174d">AXIS BANK</div>
+        <div class="rec-item" style="color:#dc2626">BOSCH</div>
+        <div class="rec-item" style="color:#1d4ed8">ICICI Bank</div>
+        <div class="rec-item" style="color:#dc2626">PARLE</div>
+        <div class="rec-item" style="color:#0d9488">Chetu</div>
+        <div class="rec-item" style="color:#b91c1c">YAMAHA</div>
+        <div class="rec-item" style="color:#1e3a8a">JUBILANT</div>
+        <div class="rec-item" style="color:#dc2626">airtel</div>
+        <div class="rec-item" style="color:#334155">Tech Mahindra</div>
+      </div>
+
+      <div class="leader-grid">
+        <div class="founder-card">
+          <img src="founder.png" alt="Shri Onkar Saran Kothiwal" />
+          <div class="founder-quote">Keep pace with the time for Strong and Dynamic nation...</div>
+          <div style="font-size:12px;margin-bottom:10px">---Shri Onkar Saran Kothiwal</div>
+          <div class="founder-sub">Our benevolent founder, (Late) Shri Onkar Saran Kothiwal, philosopher, philanthropist, legislature and believer of guiding principles of "Trust Based Management"</div>
+        </div>
+        <div class="chancellor-card">
+          <h3 style="color:#fbbf24;margin-bottom:10px;font-size:15px">Message from Chancellor</h3>
+          <p class="ch-msg">Today's world is a challenging place to live, where only the people who adapt themselves to the situation, keep pace with upcoming technologies and have the ability to align their ideas with global standards succeed.</p>
+          <div class="ch-row">
+            <img src="chancellor.png" alt="Rajiv Kothiwal" />
+            <div>
+              <div class="ch-name">Rajiv Kothiwal</div>
+              <div style="font-size:12px;color:#cbd5e1">Chancellor, IFTM University</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box"><div class="stat-num">25+</div><div class="stat-lbl">Years in Excellence</div></div>
+        <div class="stat-box"><div class="stat-num">50+</div><div class="stat-lbl">Programmes Offered</div></div>
+        <div class="stat-box"><div class="stat-num">10+</div><div class="stat-lbl">On-Campus Schools</div></div>
+        <div class="stat-box"><div class="stat-num">10000+</div><div class="stat-lbl">Students across India</div></div>
+        <div class="stat-box"><div class="stat-num">500+</div><div class="stat-lbl">Faculty Strength</div></div>
+        <div class="stat-box"><div class="stat-num">69+</div><div class="stat-lbl">Acres Campus</div></div>
+        <div class="stat-box"><div class="stat-num">1,00,000+</div><div class="stat-lbl">Library Books</div></div>
+        <div class="stat-box"><div class="stat-num">24</div><div class="stat-lbl">Hours Power Supply</div></div>
+      </div>
+    </div>
+
+    <section class="cta-band">
+      <h2>Are you planning a career in the field of Education? Become a Pro!</h2>
+      <button class="btn-red" onclick="openSearch()">CHECK RESULT / VERIFY &rarr;</button>
+    </section>
+
+    <footer class="site-footer">
+      <div class="ft-grid">
+        <div class="ft-col">
+          <h4>Quick Links</h4>
+          <ul><li>Swayam Portal</li><li>NPTEL &amp; E-Pathshala</li><li>NAD / NAI Depository</li><li>NIRF &amp; NCTE</li><li>UGC e-Samadhan Portal</li></ul>
+        </div>
+        <div class="ft-col">
+          <h4>More Links &amp; Microsites</h4>
+          <ul><li>MOUs &amp; Collaboration</li><li>Public Self Disclosure</li><li>Anti-Ragging Committee</li><li>IFTM Alumni Association</li><li>National Cadet Corps / NSS</li></ul>
+        </div>
+        <div class="ft-col">
+          <h4>Visitor Count</h4>
+          <div class="counter-box"><span>0</span><span>0</span><span>1</span><span>4</span><span>4</span><span>6</span><span>1</span><span>8</span><span>1</span></div>
+          <div style="font-size:11px;margin-bottom:8px">Website Updated on: 01-10-2026 @ 4:00 PM</div>
+          <h4>Google Map Location</h4>
+          <iframe class="ft-map" loading="lazy" src="https://maps.google.com/maps?q=IFTM+University+Moradabad&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+      </div>
+      <div class="ft-copy">&copy; All rights reserved 2021-26 <span>IFTM University, Moradabad</span></div>
+    </footer>
+  </main>
+
+  <!-- 2. RESULT SEARCH VIEW -->
+  <section id="resultSearchView" class="hidden no-print" style="padding:0 12px">
+    <div class="box-card">
+      <div class="box-head">
+        <h2>Examination Result &amp; Certificate Portal</h2>
+        <button class="btn-gold" style="padding:5px 10px;font-size:11px" onclick="showView('homeView')">HOME</button>
+      </div>
+      <div class="box-body">
+        <label class="inp-lbl" for="rollInput">Enter University Roll Number / Enrollment No. *</label>
+        <input type="text" id="rollInput" class="inp-txt" placeholder="e.g. 220104010042" onkeydown="if(event.key==='Enter') searchResult()" />
+        <button class="btn-navy" style="width:100%" onclick="searchResult()">SEARCH RESULT</button>
+        <div id="searchErr" class="err-txt"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. STUDENT RESULT HUB -->
+  <section id="resultHubView" class="hidden no-print" style="padding:0 12px">
+    <div class="box-card" style="max-width:640px">
+      <div class="box-head">
+        <h2>Student Verified Record</h2>
+        <button class="btn-gold" style="padding:5px 10px;font-size:11px" onclick="openSearch()">&larr; BACK</button>
+      </div>
+      <div class="box-body">
+        <div class="hub-info">
+          <div><strong>Candidate Name:</strong> <span id="hName"></span></div>
+          <div><strong>Roll Number:</strong> <span id="hRoll"></span> &nbsp;|&nbsp; <strong>Enrollment No.:</strong> <span id="hEnroll"></span></div>
+          <div><strong>Programme:</strong> <span id="hCourse"></span></div>
+          <div><strong>Final Status:</strong> <span style="color:#15803d;font-weight:800">PASS</span> &nbsp;|&nbsp; <strong>CGPA:</strong> <span id="hCgpa"></span></div>
+        </div>
+        <div class="hub-btns">
+          <button class="btn-navy" onclick="openCertificate()">View Marksheet / Certificate</button>
+          <button class="btn-gold" onclick="openDegree()">View Original Degree</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONSOLIDATED MARKSHEET / CERTIFICATE -->
+  <section id="certView" class="doc-wrap hidden">
+    <div class="doc-bar no-print">
+      <button class="btn-navy" onclick="showView('resultHubView')">&larr; Back</button>
+      <button class="btn-gold" onclick="openDegree()">Switch to Degree</button>
+      <button class="btn-red" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    <div class="doc-scroll">
+      <div class="doc-sheet">
+        <img src="logo.png" class="doc-wm" alt="" />
+        <div class="doc-inner">
+          <div class="doc-top-meta">
+            <span>Certificate No.: <span id="cNo"></span></span>
+            <span>Enrollment No.: <span id="cEnroll"></span></span>
+          </div>
+          <div class="doc-banner">
+            <img src="logo.png" alt="IFTM University" />
+            <div class="doc-banner-sub">ESTABLISHED BY U.P. GOVT. ACT NO. 24 OF 2010 &middot; LODHIPUR RAJPUT, DELHI ROAD, MORADABAD (U.P.)</div>
+          </div>
+          <div class="doc-title">Consolidated Statement of Marks &amp; Passing Certificate</div>
+
+          <div class="cand-grid">
+            <table class="cand-table">
+              <tr><td class="lbl">Student Name</td><td id="cName"></td><td class="lbl">Roll Number</td><td id="cRoll"></td></tr>
+              <tr><td class="lbl">Father's Name</td><td id="cFather"></td><td class="lbl">Mother's Name</td><td id="cMother"></td></tr>
+              <tr><td class="lbl">Date of Birth</td><td id="cDob"></td><td class="lbl">Session</td><td id="cSession"></td></tr>
+              <tr><td class="lbl">Programme</td><td colspan="3" id="cCourse"></td></tr>
+              <tr><td class="lbl">Exam Month</td><td id="cExam"></td><td class="lbl">Result Status</td><td><strong>PASS</strong></td></tr>
+            </table>
+            <div class="cand-photo"><img id="cPhoto" src="" alt="Candidate" /></div>
+          </div>
+
+          <table class="sem-table">
+            <thead>
+              <tr><th>Semester</th><th>Exam Session</th><th>Credits</th><th>Max Marks</th><th>Marks Obtained</th><th>SGPA</th><th>Status</th></tr>
+            </thead>
+            <tbody id="cMarksBody"></tbody>
+          </table>
+
+          <div style="font-size:13px;line-height:1.6;margin-bottom:8px">
+            <strong>Aggregate Percentage:</strong> <span id="cPercent"></span> &nbsp;|&nbsp;
+            <strong>Cumulative Grade Point Average (CGPA):</strong> <span id="cCgpa"></span> &nbsp;|&nbsp;
+            <strong>Division:</strong> <span id="cDiv"></span>
+          </div>
+
+          <div class="sec-codes">
+            <div class="bc-wrap"><svg id="cBarcode"></svg><div class="bc-txt" id="cBcTxt"></div></div>
+            <div class="seal-circle">IFTM UNIVERSITY<br/>MORADABAD<br/>OFFICE OF COE</div>
+            <div class="qr-wrap"><img id="cQr" src="" alt="QR" /><span>Scan to Verify</span></div>
+          </div>
+
+          <div class="sign-footer">
+            <div><strong>Date of Issue:</strong> <span id="cIssue"></span><br/><span>Place: Moradabad (U.P.)</span></div>
+            <div class="sign-col">
+              <svg class="sign-svg" viewBox="0 0 160 45" fill="none"><path d="M12 34 C24 8, 42 12, 36 26 C32 36, 48 16, 66 24 C82 32, 98 12, 118 24 C130 30, 142 18, 150 22" stroke="#132c66" stroke-width="2" stroke-linecap="round"/></svg>
+              <div class="sign-line">Controller of Examinations</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ORIGINAL DEGREE CERTIFICATE -->
+  <section id="degreeView" class="doc-wrap hidden">
+    <div class="doc-bar no-print">
+      <button class="btn-navy" onclick="showView('resultHubView')">&larr; Back</button>
+      <button class="btn-gold" onclick="openCertificate()">Switch to Marksheet</button>
+      <button class="btn-red" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    <div class="doc-scroll">
+      <div class="doc-sheet deg-sheet">
+        <img src="logo.png" class="doc-wm" alt="" />
+        <div class="doc-inner">
+          <div class="doc-top-meta">
+            <span>Degree Sl. No.: <span id="dNo"></span></span>
+            <span>Roll No.: <span id="dRoll"></span></span>
+            <span>Enrollment No.: <span id="dEnroll"></span></span>
+          </div>
+          <div class="doc-banner">
+            <img src="logo.png" alt="IFTM University" />
+            <div class="doc-banner-sub">MORADABAD, UTTAR PRADESH, INDIA &middot; ACCREDITED WITH 'A' GRADE BY NAAC</div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;margin:10px 0 4px">
+            <div style="width:94px"></div>
+            <div class="doc-title" style="margin:0;color:#8a5a00;font-size:20px">DEGREE CERTIFICATE</div>
+            <div class="cand-photo"><img id="dPhoto" src="" alt="Candidate" /></div>
+          </div>
+
+          <div class="deg-body">
+            Upon the recommendation of the Academic Council and by virtue of the authority vested in the University, the Executive Council of <strong>IFTM University, Moradabad</strong> hereby confers upon
+            <span class="deg-big" id="dName"></span>
+            Son of Shri <strong id="dFather"></strong> &amp; Smt. <strong id="dMother"></strong><br/>
+            the degree of
+            <span class="deg-course" id="dCourse"></span>
+            in <strong><span id="dBranch"></span></strong><br/>
+            having fulfilled all prescribed academic requirements during the session <strong><span id="dSession"></span></strong> and passed the final examination held in <strong><span id="dExam"></span></strong> in <strong><span id="dDiv"></span></strong> with <strong>CGPA <span id="dCgpa"></span></strong>.<br/>
+            Given under the Seal of the University at Moradabad on <strong><span id="dIssue"></span></strong>.
+          </div>
+
+          <div class="sec-codes">
+            <div class="bc-wrap"><svg id="dBarcode"></svg><div class="bc-txt" id="dBcTxt"></div></div>
+            <div class="seal-circle">OFFICIAL SEAL<br/>IFTM UNIVERSITY<br/>MORADABAD</div>
+            <div class="qr-wrap"><img id="dQr" src="" alt="QR" /><span>Scan to Verify</span></div>
+          </div>
+
+          <div class="sign-footer">
+            <div class="sign-col">
+              <svg class="sign-svg" viewBox="0 0 160 45" fill="none"><path d="M16 30 C32 10, 48 32, 68 18 C84 8, 96 34, 116 20 C130 12, 140 24, 148 20" stroke="#132c66" stroke-width="2" stroke-linecap="round"/></svg>
+              <div class="sign-line">Registrar</div>
+            </div>
+            <div style="text-align:center;font-size:12px"><strong>Date of Issue</strong><br/><span id="dIssue2"></span></div>
+            <div class="sign-col">
+              <svg class="sign-svg" viewBox="0 0 160 45" fill="none"><path d="M14 34 C26 12, 46 8, 42 26 C38 38, 60 16, 78 26 C92 34, 112 10, 128 24 C138 30, 146 18, 152 22" stroke="#132c66" stroke-width="2" stroke-linecap="round"/></svg>
+              <div class="sign-line">Vice-Chancellor</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
