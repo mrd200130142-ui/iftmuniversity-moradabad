@@ -103,4 +103,36 @@ window.addEventListener("DOMContentLoaded", () => {
 
   const vp = new URLSearchParams(window.location.search).get("verify");
   if (vp && (vp.toUpperCase() === student.rollNo || vp.toUpperCase() === student.enrollNo)) loadHub(true);
+});const _oldBc = drawBarcode;
+drawBarcode = function (svgId, text) {
+  _oldBc(svgId, text);
+  const s = document.getElementById(svgId);
+  if (s) s.setAttribute("preserveAspectRatio", "none");
+};
+
+window.addEventListener("DOMContentLoaded", () => {
+  const fix = document.createElement("style");
+  fix.textContent = `*{ -webkit-print-color-adjust:exact!important; print-color-adjust:exact!important; }
+  .doc-banner{ position:relative!important; overflow:hidden!important; }
+  .ban-bg{ position:absolute; inset:0; width:100%; height:100%; z-index:0; }
+  .doc-banner>*:not(.ban-bg){ position:relative; z-index:1; }
+  .bc-wrap svg{ width:235px!important; height:42px!important; }
+  .deg-body{ font-size:14.5px!important; line-height:1.82!important; margin:12px 18px 16px!important; }
+  .sign-svg{ width:145px!important; height:42px!important; }`;
+  document.head.appendChild(fix);
+
+  document.querySelectorAll(".doc-banner").forEach((b) => {
+    b.insertAdjacentHTML("afterbegin", `<svg class="ban-bg" viewBox="0 0 800 100" preserveAspectRatio="none"><rect width="800" height="100" fill="#132c66"/></svg>`);
+  });
+
+  const sigs = [
+    "M18 35 C22 10,34 8,28 32 C25 40,38 22,44 28 C48 32,54 18,60 28 C64 34,70 22,76 28 C82 32,92 12,88 30 C86 38,102 22,114 26 C126 30,142 22,158 24 M30 42 Q85 37 146 40",
+    "M22 36 L30 12 C38 10,44 18,32 24 L42 34 C48 24,56 22,60 30 C64 34,72 20,78 28 C84 34,96 16,102 28 C108 32,122 24,148 26 M26 42 Q80 38 136 40",
+    "M16 18 C22 38,28 38,36 14 C34 28,44 34,52 24 C58 18,62 32,70 26 C78 20,86 10,82 32 C80 38,96 22,106 28 C118 32,134 22,156 25 M24 41 C65 37,110 38,152 36"
+  ];
+  document.querySelectorAll(".sign-svg").forEach((el, i) => {
+    el.setAttribute("viewBox", "0 0 180 48");
+    el.innerHTML = `<path d="${sigs[i % 3]}" stroke="#132c66" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+  });
 });
+
