@@ -131,3 +131,61 @@ window.addEventListener("DOMContentLoaded", () => {
   const params = new URLSearchParams(window.location.search);
   if (params.get("view") === "result") openSearch();
 });
+toggleMenu = function (open) {
+  document.getElementById("sideDrawer").classList.toggle("open", open);
+  document.getElementById("drawerBackdrop").classList.toggle("hidden", !open);
+};
+
+window.addEventListener("DOMContentLoaded", () => {
+  const drawer = document.getElementById("sideDrawer");
+  if (drawer) drawer.classList.remove("hidden");
+
+  // 1. Live Hero Slider
+  const hero = document.querySelector(".hero");
+  if (hero) {
+    const slides = [
+      { bg: "linear-gradient(135deg,#0d2152,#1a3d8f 55%,#0f2557)", h: "IFTM University, Moradabad", p: "Lodhipur Rajput, Delhi Road (NH-24), Moradabad (U.P.) — NAAC 'A' Grade Accredited Multidisciplinary University." },
+      { bg: "linear-gradient(135deg,#1e3a8a,#b45309 65%,#0f172a)", h: "Admissions & Examinations 2026-27", p: "Engineering, Pharmacy, Management, Law & Sciences — 50+ Programmes across 10+ On-Campus Schools." },
+      { bg: "linear-gradient(135deg,#0f2942,#15803d 65%,#0c1f4a)", h: "10,000+ Students & Top Global Placements", p: "Dedicated Training & Placement Cell partnered with Sun Pharma, Bosch, ICICI Bank, MG Motor & Tech Mahindra." }
+    ];
+    let idx = 0;
+    const dots = document.createElement("div");
+    dots.className = "hero-dots";
+    slides.forEach((_, i) => {
+      const d = document.createElement("span");
+      d.className = "hero-dot" + (i === 0 ? " active" : "");
+      d.onclick = () => setSlide(i);
+      dots.appendChild(d);
+    });
+    hero.appendChild(dots);
+    function setSlide(i) {
+      idx = i;
+      hero.style.background = slides[i].bg;
+      hero.querySelector("h1").textContent = slides[i].h;
+      hero.querySelector("p").textContent = slides[i].p;
+      dots.querySelectorAll(".hero-dot").forEach((el, k) => el.classList.toggle("active", k === i));
+    }
+    setInterval(() => setSlide((idx + 1) % slides.length), 3500);
+  }
+
+  // 2. Live Vertical Auto-Scroll (News & Programs)
+  document.querySelectorAll(".news-list, .prog-ul").forEach((ul) => {
+    const box = document.createElement("div");
+    box.className = "live-box";
+    ul.parentNode.insertBefore(box, ul);
+    box.appendChild(ul);
+    ul.innerHTML += ul.innerHTML;
+    ul.classList.add("live-track");
+  });
+
+  // 3. Live Horizontal Recruiters Slider
+  const rec = document.querySelector(".rec-grid");
+  if (rec) {
+    const wrap = document.createElement("div");
+    wrap.className = "rec-slider";
+    rec.parentNode.insertBefore(wrap, rec);
+    wrap.appendChild(rec);
+    rec.innerHTML += rec.innerHTML;
+    rec.classList.add("rec-track");
+  }
+});
